@@ -1,4 +1,4 @@
-# 🏀 CTH Lannion – [Nom du projet]
+# 🏀 CTH Lannion – Digital Mind
 
 > Solution digitale réalisée dans le cadre d'un projet d'école pour le **Club Trégorrois Handisport de Lannion (CTH Lannion)**, club de basket fauteuil des Côtes-d'Armor.
 

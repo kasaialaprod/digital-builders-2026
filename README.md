@@ -58,8 +58,7 @@ Le **CTH Lannion** est un club de basket fauteuil breton fondé en 1979. Il enga
 | Exécution | Node.js 24 LTS |
 | Base de données | PostgreSQL |
 | Styles | [CSS Modules ou Tailwind : à préciser] |
-| Stockage des médias | [S3 / R2 / Vercel Blob : à préciser] |
-| Hébergement | [VPS ou Vercel : à préciser] |
+| Hébergement | VPS |
 
 ## 📦 Installation
 
@@ -108,7 +107,6 @@ Le fichier `.env` n'est jamais commité. `.env.example` liste les variables sans
 | `PAYLOAD_SECRET` | Clé de chiffrement des sessions (longue chaîne aléatoire) | générer avec `openssl rand -hex 32` |
 | `NEXT_PUBLIC_SERVER_URL` | URL publique du site | `http://localhost:3000` |
 | `WEBHOOK_SECRET` | Signature des webhooks envoyés aux AIA | chaîne aléatoire |
-| `[STOCKAGE_*]` | Identifiants du stockage des médias | [à compléter selon le service choisi] |
 | `[SMTP_*]` | Envoi des e-mails (accusés de réception) | [à compléter] |
 
 ## 🚀 Utilisation
@@ -179,10 +177,11 @@ Objectif : niveau AA du WCAG / RGAA. Les audits (Lighthouse, axe ou WAVE) et leu
 
 | Membre | Rôle |
 |---|---|
-| [Prénom Nom] | Développement |
+| Israël | Développement |
 | [Prénom Nom] | Webdesign |
 | [Prénom Nom] | Marketing (MKIT) |
 | [Prénom Nom] | Automatisation (AIA) |
+j'ai zappé le nom des autres je demanderai plus tard 
 
 ## 📄 Licence
 
